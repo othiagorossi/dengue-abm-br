@@ -1,0 +1,22 @@
+{
+  "name": "dengue-estoques-agentes",
+  "version": "1.0.0",
+  "description": "Modelo didático de dengue com humanos e mosquitos em dois paradigmas lado a lado: estoques e fluxos (Ross-Macdonald) e agentes.",
+  "license": "MIT",
+  "author": "Thiago Joel Angrizanes Rossi",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "reproduzir": "node scripts/reproduzir.ts",
+    "baixar-dados": "node scripts/baixar-infodengue.ts",
+    "test": "node --test test/*.test.ts",
+    "tipos": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "6.0.2"
+  }
+}

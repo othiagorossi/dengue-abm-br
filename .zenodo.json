@@ -1,0 +1,37 @@
+{
+  "title": "Dengue em dois paradigmas: estoques e fluxos e agentes",
+  "upload_type": "software",
+  "description": "<p>Modelo didático da dengue com humanos e mosquitos, escrito duas vezes com os mesmos parâmetros: um modelo de estoques e fluxos (Ross-Macdonald) e um modelo baseado em agentes, com pessoas em casas numa grade de 40 por 40 e mosquitos individuais. Uma cidade inventada de 4.800 pessoas é simulada por três anos, com chuva sazonal. O pacote inclui os casos semanais de dengue de São Paulo publicados pelo InfoDengue (Fiocruz e FGV), de 2014 a 2026, e compara com eles a forma e o calendário da curva do modelo; nenhum parâmetro é estimado a partir desses dados. O código é TypeScript sem dependências e roda direto no Node.js 22.18 ou mais recente; o repositório traz um script que reproduz todos os resultados do README e testes que os conferem. É a base da simulação de dengue da plataforma stochastica (https://stochastica.xyz.br), em desenvolvimento. Parâmetros ilustrativos, sem calibração com dados reais. Não é ferramenta de previsão.</p><p>A teaching model of dengue with humans and mosquitoes, implemented as a stock-and-flow (Ross-Macdonald) model and as an agent-based model with the same parameters, with weekly dengue cases for São Paulo from InfoDengue (2014–2026) used to compare the timing and shape of the model's season; nothing is fitted to these data. Illustrative, uncalibrated parameters; not a forecasting tool. Documentation in Portuguese.</p>",
+  "creators": [
+    {
+      "name": "Rossi, Thiago Joel Angrizanes",
+      "affiliation": "Escola de Artes, Ciências e Humanidades, Universidade de São Paulo (EACH-USP)"
+    }
+  ],
+  "license": "MIT",
+  "language": "por",
+  "keywords": [
+    "dengue",
+    "Aedes aegypti",
+    "Ross-Macdonald",
+    "agent-based model",
+    "modelo baseado em agentes",
+    "system dynamics",
+    "dinâmica de sistemas",
+    "epidemiologia",
+    "ensino",
+    "InfoDengue",
+    "São Paulo"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://stochastica.xyz.br",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.1101/046193",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

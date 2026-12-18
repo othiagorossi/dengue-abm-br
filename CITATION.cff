@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "Se usar este modelo, cite-o com estes dados (ou com o DOI do Zenodo, quando existir)."
+type: software
+title: "Dengue em dois paradigmas: estoques e fluxos e agentes"
+abstract: >-
+  Modelo didático da dengue com humanos e mosquitos, escrito duas vezes com os
+  mesmos parâmetros: um modelo de estoques e fluxos (Ross-Macdonald) e um modelo
+  baseado em agentes, com pessoas em casas numa grade e mosquitos individuais.
+  Uma cidade inventada de 4.800 pessoas, por três anos, com chuva sazonal.
+  Inclui os casos semanais de dengue de São Paulo publicados pelo InfoDengue
+  (2014 a 2026) e compara com eles a forma e o calendário da curva do modelo.
+  Parâmetros ilustrativos, sem calibração. Não é ferramenta de previsão.
+authors:
+  - family-names: "Rossi"
+    given-names: "Thiago Joel Angrizanes"
+    affiliation: "Escola de Artes, Ciências e Humanidades, Universidade de São Paulo (EACH-USP)"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # PREENCHER e tirar o # do começo da linha
+version: "1.0.0"
+license: MIT
+url: "https://stochastica.xyz.br"
+# repository-code: "https://github.com/othiagorossi/NOME-DO-REPOSITORIO"   # PREENCHER quando o repositório existir
+keywords:
+  - dengue
+  - Aedes aegypti
+  - Ross-Macdonald
+  - agent-based model
+  - modelo baseado em agentes
+  - system dynamics
+  - dinâmica de sistemas
+  - epidemiologia
+  - ensino
+  - InfoDengue
+  - São Paulo
+references:
+  - type: article
+    title: "InfoDengue: a nowcasting system for the surveillance of dengue fever transmission"
+    authors:
+      - family-names: "Codeço"
+        given-names: "Cláudia Torres"
+      - name: "et al."
+    year: 2016
+    doi: "10.1101/046193"
+    notes: "Fonte dos dados em dados/infodengue-sao-paulo.csv (https://info.dengue.mat.br), baixados em 18/12/2026."
+  - type: book
+    title: "The Epidemiology and Control of Malaria"
+    authors:
+      - family-names: "Macdonald"
+        given-names: "George"
+    year: 1957
+    publisher:
+      name: "Oxford University Press"
