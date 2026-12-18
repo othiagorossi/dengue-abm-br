@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Se usar este modelo, cite-o com estes dados (ou com o DOI do Zenodo, quando existir)."
+message: "Se usar este modelo, cite-o com https://doi.org/10.5281/zenodo.25395989."
 type: software
 title: "Dengue em dois paradigmas: estoques e fluxos e agentes"
 abstract: >-
@@ -14,11 +14,11 @@ authors:
   - family-names: "Rossi"
     given-names: "Thiago Joel Angrizanes"
     affiliation: "Escola de Artes, Ciências e Humanidades, Universidade de São Paulo (EACH-USP)"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # PREENCHER e tirar o # do começo da linha
+    orcid: "https://orcid.org/0000-0002-8246-2393"   # PREENCHER e tirar o # do começo da linha
 version: "1.0.0"
 license: MIT
 url: "https://stochastica.xyz.br"
-# repository-code: "https://github.com/othiagorossi/NOME-DO-REPOSITORIO"   # PREENCHER quando o repositório existir
+repository-code: "https://github.com/othiagorossi/dengue-abm-br"   # PREENCHER quando o repositório existir
 keywords:
   - dengue
   - Aedes aegypti

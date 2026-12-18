@@ -1,5 +1,7 @@
 # Dengue em dois paradigmas: estoques e fluxos e agentes
 
+![DOI](https://doi.org/10.5281/zenodo.25395989)
+
 Modelo didático da dengue com humanos e mosquitos, escrito duas vezes com os mesmos parâmetros: um modelo de estoques e fluxos (dinâmica de sistemas, na linha de Ross e Macdonald) e um modelo baseado em agentes, com pessoas em casas e cada mosquito como um indivíduo. Os dois rodam lado a lado numa cidade inventada de 4.800 pessoas, por três anos, para mostrar por que a dengue volta todo verão e explode em alguns anos.
 
 Este pacote é a base da simulação de dengue da plataforma [stochastica](https://stochastica.xyz.br), com os mesmos parâmetros e a mesma semente, os números serão os mesmos.
@@ -172,7 +174,7 @@ Os dados do InfoDengue só servem para a comparação acima: o modelo não os us
 
 ## Como citar
 
-Use os dados de citação deste repositório (`CITATION.cff`) ou o DOI do Zenodo, quando existir. Se usar a plataforma, cite também a stochastica.
+Cite pelo DOI do Zenodo: https://doi.org/10.5281/zenodo.25395989 (todas as versões). Os dados de citação completos estão em CITATION.cff. Se usar a plataforma, cite também a stochastica.
 
 ## Referências
 
